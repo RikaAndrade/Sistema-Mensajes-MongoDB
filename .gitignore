@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+
+# Compilación
+bin/
+obj/
+
+# Configuración local
+appsettings.json
